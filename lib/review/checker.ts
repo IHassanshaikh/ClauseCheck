@@ -205,7 +205,11 @@ export async function checkRuleWithGemini(
       const message = err instanceof Error ? err.message : String(err);
 
       if (status === 429) {
-        return {
+        const retryMatch = message.match(/retry in\s+([^."]+)/i);
+        const friendly = retryMatch
+          ? `Free-tier quota reached on ${model} (retry in ${retryMatch[1]}).`
+          : `Free-tier quota/rate limit reached on ${model}.`;
+        lastResult = {
           verdict: null,
           model,
           latencyMs,
@@ -213,8 +217,10 @@ export async function checkRuleWithGemini(
           inputTokens: null,
           outputTokens: null,
           outcome: "quota_exceeded",
-          errorMessage: `Gemini quota/rate limit exceeded: ${message}`,
+          errorMessage: friendly,
         };
+        // Rotate to the next fallback model, which has its own daily quota
+        continue;
       }
 
       lastResult = {
@@ -234,6 +240,14 @@ export async function checkRuleWithGemini(
       }
       break;
     }
+  }
+
+  if (lastResult?.outcome === "quota_exceeded") {
+    return {
+      ...lastResult,
+      errorMessage:
+        "All configured Gemini free-tier models reached their daily quota. Switch API key, enable billing in Google AI Studio, or retry later.",
+    };
   }
 
   return (

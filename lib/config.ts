@@ -1,7 +1,13 @@
 export const config = {
   geminiApiKey: process.env.GEMINI_API_KEY ?? "",
   geminiModel: process.env.GEMINI_MODEL ?? "gemini-2.5-flash",
-  geminiFallbackModels: ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.6-flash"],
+  geminiFallbackModels: [
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+    "gemini-2.0-flash",
+    "gemini-2.0-flash-lite",
+    "gemini-3.6-flash",
+  ],
   databaseUrl:
     process.env.TURSO_DATABASE_URL ??
     process.env.DATABASE_URL ??
