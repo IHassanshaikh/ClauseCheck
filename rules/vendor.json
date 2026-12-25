@@ -1,0 +1,64 @@
+{
+  "id": "vendor-v1",
+  "name": "Vendor Contract Checklist",
+  "version": "1.0.0",
+  "description": "First-pass review of commercial vendor agreements against 8 essential contract protections.",
+  "rules": [
+    {
+      "id": "VEND-01",
+      "title": "Term and termination rights",
+      "description": "The agreement defines the contract duration, renewal mechanics, and clear rights for termination for cause (with cure period) or convenience with notice.",
+      "retrieval_query": "term renewal termination for cause convenience notice period cure",
+      "severity": "high"
+    },
+    {
+      "id": "VEND-02",
+      "title": "Limitation of liability cap",
+      "description": "There is a clear liability cap (e.g., fees paid in the prior 12 months) and exclusion of indirect or consequential damages, noting any carve-outs.",
+      "retrieval_query": "limitation of liability cap consequential damages indirect maximum liability",
+      "severity": "critical"
+    },
+    {
+      "id": "VEND-03",
+      "title": "Indemnification obligations",
+      "description": "The agreement specifies indemnification coverage (such as IP infringement, data breach, or gross negligence) and the procedure for handling claims.",
+      "retrieval_query": "indemnify indemnification hold harmless IP infringement third party claim",
+      "severity": "high"
+    },
+    {
+      "id": "VEND-04",
+      "title": "Confidentiality obligations",
+      "description": "Both parties are bound to protect confidential information, with clear definitions, permitted disclosures, exceptions, and survival duration.",
+      "retrieval_query": "confidential information non-disclosure confidentiality obligations survival",
+      "severity": "high"
+    },
+    {
+      "id": "VEND-05",
+      "title": "Service level agreement (SLA)",
+      "description": "The vendor commits to measurable uptime, response times, support commitments, or remedies/service credits if service levels are missed.",
+      "retrieval_query": "SLA service level uptime availability response time service credits remedy",
+      "severity": "medium"
+    },
+    {
+      "id": "VEND-06",
+      "title": "Governing law and dispute resolution",
+      "description": "The contract specifies the governing law, jurisdiction, venue, or dispute resolution process (such as arbitration or courts).",
+      "retrieval_query": "governing law jurisdiction venue dispute resolution arbitration courts",
+      "severity": "medium"
+    },
+    {
+      "id": "VEND-07",
+      "title": "Customer data ownership",
+      "description": "The agreement explicitly states that the customer retains all right, title, and interest in customer data and restricts vendor reuse.",
+      "retrieval_query": "data ownership customer data intellectual property license rights title",
+      "severity": "critical"
+    },
+    {
+      "id": "VEND-08",
+      "title": "Payment terms and invoicing",
+      "description": "Fees, billing frequency, payment due dates (e.g., Net 30), disputed invoice handling, and any late-fee terms are clearly stated.",
+      "retrieval_query": "payment terms invoice fees Net 30 billing late fee taxes",
+      "severity": "low"
+    }
+  ]
+}

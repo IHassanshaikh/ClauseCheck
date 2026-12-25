@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --bg-app: #f8fafc;
+  --bg-surface: #ffffff;
+  --border-default: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent: #4f46e5;
+  --pass-fg: #15803d;
+  --pass-bg: #dcfce7;
+  --flag-fg: #b45309;
+  --flag-bg: #fef3c7;
+  --missing-fg: #b91c1c;
+  --missing-bg: #fee2e2;
+  --unverified-fg: #475569;
+  --unverified-bg: #e2e8f0;
+  --highlight: #fde68a;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-source-serif), "Source Serif 4", Georgia, serif;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+mark.citation-highlight {
+  background-color: var(--highlight);
+  color: var(--text-primary);
+  border-radius: 3px;
+  padding: 1px 2px;
+  box-shadow: 0 0 0 2px #f59e0b44;
+}

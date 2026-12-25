@@ -1,0 +1,19 @@
+SAAS ENTERPRISE INVOICE & ORDER FORM — INV-2026-0104
+Vendor: QuickStack AI Corp.
+Customer: Summit FinTech Inc.
+Invoice Date: December 12, 2026 | Annual Total: $24,000.00
+
+1. Subscription and Payment
+Annual subscription of $24,000.00 due upon receipt (Net 0). Non-refundable under any circumstances. Auto-renews at Vendor's then-current list price unless cancelled 90 days in advance.
+
+2. Liability
+Customer's liability to Vendor is unlimited. Vendor's total liability shall not exceed $100 regardless of the cause of action or fees paid.
+
+3. Data Usage
+Vendor may use Customer Data and uploaded documents to train, tune, and improve Vendor's commercial AI models and share anonymized insights with third-party partners.
+
+4. Termination
+Vendor may suspend or terminate access at any time without notice or refund. Customer may only terminate for cause with 90 days' notice.
+
+5. Service Availability
+Service is provided "AS IS" with no uptime guarantee, no support response times, and no service credits.

@@ -1,0 +1,29 @@
+VENDOR SERVICE INVOICE & TERMS — INV-2026-0101
+Supplier: Northstar Cloud Analytics Inc.
+Customer: Harborview Logistics LLC
+Invoice Date: December 1, 2026 | Due Date: December 31, 2026 (Net 30)
+Subtotal: $12,000.00 | Tax: $960.00 | Total Due: $12,960.00
+
+1. Term and Termination
+This Agreement remains in effect for 12 months and renews automatically unless either party provides 30 days' prior written notice. Either party may terminate for material breach if uncured after 15 days' written notice.
+
+2. Limitation of Liability
+Each party's aggregate liability under this Agreement is capped at the total fees paid or payable in the 12 months preceding the claim ($12,000.00). Neither party shall be liable for indirect, incidental, or consequential damages.
+
+3. Indemnification
+Supplier shall indemnify and hold harmless Customer from third-party claims alleging that the Cloud Service infringes any valid intellectual property right, provided Customer gives prompt written notice and reasonable cooperation.
+
+4. Confidentiality
+Both parties shall protect Confidential Information using at least reasonable care and use it solely to perform obligations under this Agreement. Confidentiality obligations survive termination for 3 years.
+
+5. Service Level Agreement (SLA)
+Supplier commits to 99.9% monthly uptime availability and responds to critical Severity-1 outages within 1 hour. Missed SLA targets entitle Customer to a 10% service credit on the monthly invoice.
+
+6. Governing Law and Jurisdiction
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws principles. Disputes shall be resolved exclusively in the state or federal courts located in Wilmington, Delaware.
+
+7. Customer Data Ownership
+Customer retains all right, title, and interest in and to Customer Data. Supplier receives a limited license solely to host and process Customer Data to deliver the Service and shall not sell or reuse Customer Data.
+
+8. Payment Terms
+Invoices are issued annually in advance and payable Net 30 from the invoice date. Disputed amounts must be raised in writing within 15 days. Overdue undisputed balances accrue interest at 1.0% per month.

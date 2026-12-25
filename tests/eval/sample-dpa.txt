@@ -1,0 +1,22 @@
+DATA PROCESSING AGREEMENT (SYNTHETIC SAMPLE)
+
+1. Lawful Basis and Controller Instructions
+The Processor shall process Personal Data solely on documented instructions from the Controller in accordance with Article 28 of the GDPR and solely for the purpose of providing the contracted cloud analytics service.
+
+2. Categories of Personal Data and Data Subjects
+The categories of Personal Data processed include customer names, business email addresses, IP addresses, and usage logs. Data subjects are the Controller's employees and authorized end users.
+
+3. Data Retention and Deletion
+Personal Data shall be retained for the duration of the Agreement and for no longer than 30 days following termination. Upon written request from the Controller or upon termination, the Processor shall securely delete or return all Personal Data unless applicable law requires storage.
+
+4. Sub-processors
+The Processor has general written authorization to engage sub-processors listed at its trust center. The Processor shall provide at least 30 days' prior written notice before authorizing any new sub-processor and shall impose data protection obligations no less protective than this Agreement.
+
+5. Security Measures
+The Processor implements appropriate technical and organizational measures, including AES-256 encryption at rest, TLS 1.3 encryption in transit, role-based access control, and annual SOC 2 Type II audits. Personnel with access to Personal Data are bound by confidentiality obligations.
+
+6. Personal Data Breach Notification
+The Processor shall notify the Controller without undue delay, and in any event within 48 hours of becoming aware of a confirmed Personal Data Breach, providing known details of the nature, scope, and remediation steps.
+
+7. Data Subject Rights
+Taking into account the nature of processing, the Processor shall assist the Controller through appropriate technical measures in fulfilling data subject requests for access, rectification, erasure, restriction, and portability.

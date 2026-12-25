@@ -1,0 +1,18 @@
+INVOICE & SHORT-FORM AGREEMENT — INV-2026-0102
+Supplier: BrightPixel Design Studio
+Customer: Crestline Retail Co.
+Invoice Date: December 5, 2026 | Amount Due: $4,500.00
+
+1. Services and Term
+BrightPixel will deliver website redesign mockups between December 5, 2026 and January 15, 2027. Either party may cancel with 7 days' email notice.
+
+2. Payment Terms
+Full payment of $4,500.00 is due within 14 days of invoice receipt via ACH transfer. Late payments incur a 2% fee per month.
+
+3. Confidentiality
+Design files and pricing shared during the project must not be disclosed to competitors without written consent for 1 year.
+
+4. Governing Law
+This invoice is governed by the laws of New York.
+
+Note: No limitation of liability, indemnification, SLA, or customer data ownership clauses are included in this invoice.

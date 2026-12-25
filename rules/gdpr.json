@@ -1,0 +1,78 @@
+{
+  "id": "gdpr-v1",
+  "name": "GDPR Data Processing Checklist",
+  "version": "1.0.0",
+  "description": "Checks a data processing agreement or privacy policy against 10 core GDPR compliance obligations.",
+  "rules": [
+    {
+      "id": "GDPR-01",
+      "title": "Lawful basis is stated",
+      "description": "The document identifies the lawful basis for processing personal data (such as consent, contract necessity, legal obligation, or legitimate interests) or states that the processor acts only on controller instructions.",
+      "retrieval_query": "lawful basis processing instructions controller Article 6 Article 28",
+      "severity": "critical"
+    },
+    {
+      "id": "GDPR-02",
+      "title": "Purpose limitation is defined",
+      "description": "Personal data is processed strictly for specified, explicit, and legitimate purposes described in the agreement, and not further processed in an incompatible way.",
+      "retrieval_query": "purpose limitation scope of processing specified explicit purposes compatible",
+      "severity": "high"
+    },
+    {
+      "id": "GDPR-03",
+      "title": "Data categories and data subjects are listed",
+      "description": "The agreement specifies the types or categories of personal data processed and the categories of data subjects involved.",
+      "retrieval_query": "categories of personal data types of data data subjects annex schedule",
+      "severity": "medium"
+    },
+    {
+      "id": "GDPR-04",
+      "title": "Retention period is defined",
+      "description": "The agreement states how long personal data is kept or the criteria used to determine the storage duration.",
+      "retrieval_query": "data retention period storage duration deletion schedule how long kept",
+      "severity": "high"
+    },
+    {
+      "id": "GDPR-05",
+      "title": "Deletion or return on termination or request",
+      "description": "The processor commits to deleting or returning all personal data upon termination of services or upon controller request, unless law requires storage.",
+      "retrieval_query": "delete return personal data termination end of contract erasure request",
+      "severity": "high"
+    },
+    {
+      "id": "GDPR-06",
+      "title": "Sub-processor authorization and flow-down",
+      "description": "Use of sub-processors requires prior written or general authorization, advance notice of changes, and equivalent data protection obligations flowed down.",
+      "retrieval_query": "sub-processor subprocessors third party authorization notice flow down",
+      "severity": "high"
+    },
+    {
+      "id": "GDPR-07",
+      "title": "International data transfers are safeguarded",
+      "description": "Any cross-border transfer of personal data outside the EEA/UK is covered by an adequacy decision, Standard Contractual Clauses (SCCs), or other lawful safeguard.",
+      "retrieval_query": "international transfer cross-border EEA standard contractual clauses SCC adequacy",
+      "severity": "critical"
+    },
+    {
+      "id": "GDPR-08",
+      "title": "Technical and organizational security measures",
+      "description": "The document requires appropriate technical and organizational security measures (e.g., encryption, access control, confidentiality obligations) to protect personal data.",
+      "retrieval_query": "security measures encryption access control technical organizational TOMs confidentiality",
+      "severity": "critical"
+    },
+    {
+      "id": "GDPR-09",
+      "title": "Personal data breach notification",
+      "description": "The processor must notify the controller of a personal data breach without undue delay (ideally within a defined timeframe such as 24–72 hours) and provide relevant details.",
+      "retrieval_query": "data breach notification incident security breach undue delay hours",
+      "severity": "critical"
+    },
+    {
+      "id": "GDPR-10",
+      "title": "Assistance with data subject rights",
+      "description": "The processor assists the controller in responding to data subject rights requests (access, rectification, erasure, restriction, portability, objection).",
+      "retrieval_query": "data subject rights access erasure rectification portability objection assistance",
+      "severity": "medium"
+    }
+  ]
+}
